@@ -1,0 +1,27 @@
+﻿{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"EngineVersion": "5.8.0",
+	"FriendlyName": "Shared Menu Widgets",
+	"Description": "Provides reusable menu controls with Blueprint-owned appearance, shared text typography, and configurable key icons.",
+	"Category": "Shared Framework",
+	"CreatedBy": "Nicolas Pauchet",
+	"CreatedByURL": "",
+	"DocsURL": "https://github.com/exoo-dev/SharedMenuWidgets/blob/main/Docs/DOCUMENTATION.md",
+	"MarketplaceURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "SharedMenuWidgets",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64"
+			]
+		}
+	]
+}
